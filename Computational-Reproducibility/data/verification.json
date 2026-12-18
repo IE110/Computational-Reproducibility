@@ -1,0 +1,16 @@
+{
+ "lemma1_max_abs_error": 4.440892098500626e-16,
+ "lemma2_max_abs_error": 1.0547118733938987e-15,
+ "lemma2_cases_with_DF_negative": 2770,
+ "lemma3_max_abs_error_Vprime": 1.5313650347792418e-10,
+ "prop1_max_number_of_local_maximisers": 2,
+ "prop1_draws_with_two_local_maximisers": 424,
+ "lemma4_cash_identity_max_abs_error": 1.7763568394002505e-15,
+ "lemma4_eq23_with_cap_term_max_abs_error": 1.7763568394002505e-15,
+ "lemma5_max_abs_effort_difference": 0.00023623277021200817,
+ "lemma5_cases": 400,
+ "prop4i_bonus_diff": 0.790323042001372,
+ "prop4i_stake_plus_plan": 0.7903230420013719,
+ "prop4iii_gap_numeric": 0.21134938566462147,
+ "prop4iii_gap_formula": 0.2113493856646215
+}
